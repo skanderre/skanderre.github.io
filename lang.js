@@ -98,7 +98,7 @@
 
     // Experience
     "Now working on applied AI, after several internships and a part-time job alongside my studies.": "Aujourd'hui dans l'IA appliquée, après plusieurs stages et un emploi à temps partiel pendant mes études.",
-    "2026 – Present": "2026 – Présent",
+    "Jul 2026 – Present": "Juil. 2026 – Présent",
     'AI Engineer <span class="at">Leaders Solutions</span>': 'Ingénieur IA <span class="at">Leaders Solutions</span>',
     "Building the two document readers shown above: CNAM insurance booklets and handwritten prescriptions, from the OCR and vision models to the API and review screens.":
       "Développement des deux lecteurs de documents présentés plus haut, carnets CNAM et ordonnances manuscrites : des modèles d'OCR et de vision à l'API et aux écrans de vérification.",
