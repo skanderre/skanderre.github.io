@@ -286,7 +286,7 @@ mark.hl::before {
 /* ---------- about ---------- */
 .about-grid { display: grid; grid-template-columns: 380px 1fr; gap: clamp(30px, 6vw, 100px); margin-top: 50px; }
 .portrait { margin: 0; position: relative; align-self: start; }
-.portrait img { border-radius: 4px; transition: transform .8s var(--ease); aspect-ratio: 640/748; object-fit: cover; }
+.portrait img { width: 100%; height: auto; border-radius: 4px; transition: transform .8s var(--ease); aspect-ratio: 640/748; object-fit: cover; }
 .portrait:hover img { transform: scale(1.015); }
 .portrait figcaption { position: absolute; right: -14px; bottom: -36px; font-size: 26px; color: var(--red); transform: rotate(-5deg); }
 .big-p { font: 300 clamp(24px, 2.4vw, 32px)/1.35 var(--serif); margin: 0 0 26px; }
