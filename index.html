@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skander Rekik — Full Stack &amp; AI Engineer</title>
+<meta name="description" content="Skander Rekik, Full Stack & AI Engineer in Tunis. I build software that reads documents: insurance cards, handwritten prescriptions, CVs.">
+<meta property="og:title" content="Skander Rekik — Full Stack & AI Engineer">
+<meta property="og:description" content="I build software that reads the paperwork nobody wants to type.">
+<meta property="og:image" content="assets/skander.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2316140f'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' font-style='italic' text-anchor='middle' fill='%23f3efe6'%3Esr%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a href="#top" class="mark" aria-label="Back to top"><em>sr</em></a>
+  <nav>
+    <a href="#work">Work</a>
+    <a href="#experience">Experience</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="topbar-right">
+    <span class="clock mono"><span class="dot"></span>Tunis <span id="clock">--:--</span></span>
+    <a class="btn btn-small" href="assets/Skander_Rekik_CV_2026.pdf" download>CV <span aria-hidden="true">↓</span></a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-text">
+    <p class="eyebrow mono reveal">Skander Rekik — Full Stack &amp; AI Engineer</p>
+    <h1 class="headline">
+      <span class="line"><span>I build software</span></span>
+      <span class="line"><span>that reads the</span></span>
+      <span class="line"><span><mark class="hl">paperwork</mark> nobody</span></span>
+      <span class="line"><span>wants to <em>type.</em></span></span>
+    </h1>
+    <p class="lede reveal">
+      Software engineer from Tunis, graduated 2026 with highest distinction.
+      I work across the whole stack: Angular and Spring Boot on one side,
+      OCR, computer vision and NLP models on the other. Lately: insurance
+      booklets, handwritten prescriptions and CVs.
+    </p>
+    <div class="hero-cta reveal">
+      <a class="btn magnetic" href="#work">See the work</a>
+      <a class="link-arrow" href="mailto:skander.rekik.sr@gmail.com">skander.rekik.sr@gmail.com</a>
+    </div>
+  </div>
+
+  <!-- Scanner demo -->
+  <figure class="scanner reveal" aria-label="Animation: a scanned card is read field by field">
+    <div class="doc">
+      <div class="doc-head">
+        <span class="doc-title">Carnet de soins</span>
+        <span class="doc-no mono">N° 07 · 2026</span>
+      </div>
+      <div class="doc-row" data-field="0"><span class="lbl">Nom</span><span class="val">BEN SALAH AMINE</span></div>
+      <div class="doc-row" data-field="1"><span class="lbl">Identifiant</span><span class="val">1288 4417 / 52</span></div>
+      <div class="doc-row" data-field="2"><span class="lbl">Caisse</span><span class="val">CNSS</span></div>
+      <div class="doc-row" data-field="3"><span class="lbl">Valable du</span><span class="val">01/01/2026 au 31/12/2026</span></div>
+      <div class="doc-row" data-field="4"><span class="lbl">Médecin</span><span class="val">DR. TRABELSI</span></div>
+      <div class="doc-stamp">vu</div>
+      <div class="scanline"></div>
+    </div>
+    <pre class="json mono" aria-hidden="true"><code id="json-out"></code></pre>
+    <figcaption class="mono">fig. 1 — what my extractor does, minus the 100 DPI noise. Sample data.</figcaption>
+  </figure>
+</section>
+
+<!-- ============ TICKER ============ -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>Angular</span><i>✶</i><span>Spring Boot</span><i>✶</i><span>FastAPI</span><i>✶</i><span>PyTorch</span><i>✶</i><span>PaddleOCR</span><i>✶</i><span>Sentence Transformers</span><i>✶</i><span>Oracle</span><i>✶</i><span>PostgreSQL</span><i>✶</i><span>Docker</span><i>✶</i><span>Kubernetes</span><i>✶</i><span>React · Next.js</span><i>✶</i><span>OpenCV</span><i>✶</i>
+    <span>Angular</span><i>✶</i><span>Spring Boot</span><i>✶</i><span>FastAPI</span><i>✶</i><span>PyTorch</span><i>✶</i><span>PaddleOCR</span><i>✶</i><span>Sentence Transformers</span><i>✶</i><span>Oracle</span><i>✶</i><span>PostgreSQL</span><i>✶</i><span>Docker</span><i>✶</i><span>Kubernetes</span><i>✶</i><span>React · Next.js</span><i>✶</i><span>OpenCV</span><i>✶</i>
+  </div>
+</div>
+
+<!-- ============ FACTS ============ -->
+<section class="facts">
+  <div class="fact reveal"><span class="num" data-count="25788" data-sep="1">0</span><span class="cap">prescriptions used to train a model that predicts lab analyses</span></div>
+  <div class="fact reveal"><span class="num" data-count="93759" data-sep="1">0</span><span class="cap">job–candidate pairs used to fine-tune TalentMatcher's NLP model</span></div>
+  <div class="fact reveal"><span class="num" data-count="4">0</span><span class="cap">years of part-time work alongside my degree</span></div>
+  <div class="fact reveal"><span class="num num-text">Très&nbsp;Bien</span><span class="cap">highest distinction, Software Engineering, Université Sesame 2026</span></div>
+</section>
+
+<!-- ============ WORK ============ -->
+<section id="work" class="section">
+  <div class="section-head">
+    <span class="mono idx">01</span>
+    <h2 class="reveal">Selected work</h2>
+    <p class="reveal">Three projects I'd happily walk you through in an interview. Real data, real users, measured results.</p>
+  </div>
+
+  <!-- Project 1: CNAM -->
+  <article class="case reveal">
+    <div class="case-meta">
+      <span class="mono case-no">A</span>
+      <h3>Health-insurance booklet reader</h3>
+      <p class="mono tags">Python · OpenCV · PaddleOCR · fine-tuning · FastAPI</p>
+    </div>
+    <div class="case-body">
+      <p class="case-intro">
+        Medical labs in Tunisia retype every patient's CNAM booklet by hand.
+        The only input is a <strong>100 DPI scan</strong>: faint ink, stamps over the text,
+        pages turned sideways, two different printings of the form. I built the
+        pipeline that turns that scan into clean, checked fields.
+      </p>
+      <ol class="pipeline">
+        <li><b>Align</b> the scan to a reference with feature matching, retrying rotated versions when the fit is weak</li>
+        <li><b>Detect the layout</b> and cut each field from the raw image, so text off the card frame isn't lost</li>
+        <li><b>Erase the printed form</b> with a blank template and keep only typed ink</li>
+        <li><b>Read each word four ways</b> and vote, then fix dates, IDs and names with a dictionary. Every correction is flagged.</li>
+        <li><b>Fine-tune the OCR model</b> on real crops plus synthetic text that mimics the scan damage</li>
+        <li><b>Serve it</b> as a FastAPI endpoint, plus a small labelling tool to review results</li>
+      </ol>
+      <div class="bars">
+        <p class="mono bars-title">Fields read exactly right, on a held-out test set</p>
+        <div class="bar-row">
+          <span class="bar-lbl">Clear scans</span>
+          <div class="bar"><span class="bar-before" style="--w:61%"></span><span class="bar-after" style="--w:80%"></span></div>
+          <span class="bar-val mono">61% → <b>80%</b></span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-lbl">Damaged scans</span>
+          <div class="bar"><span class="bar-before" style="--w:23%"></span><span class="bar-after" style="--w:54%"></span></div>
+          <span class="bar-val mono">23% → <b>54%</b></span>
+        </div>
+        <p class="note">OCR model accuracy on its validation words went from 40% to 88.5% after fine-tuning. About 5 seconds per card, on CPU.</p>
+      </div>
+    </div>
+  </article>
+
+  <!-- Project 2: Prescriptions -->
+  <article class="case reveal">
+    <div class="case-meta">
+      <span class="mono case-no">B</span>
+      <h3>Handwritten prescription reader</h3>
+      <p class="mono tags">PyTorch · EfficientNet · CTC handwriting model · RapidOCR · FastAPI</p>
+    </div>
+    <div class="case-body">
+      <div class="rx" aria-hidden="true">
+        <div class="rx-paper">
+          <p class="rx-head">Dr. ——— · Médecine générale</p>
+          <p class="hand h1">Glycémie à jeun</p>
+          <p class="hand h2">Créat · Urée</p>
+          <p class="hand h3">NFS, VS</p>
+          <p class="hand h4">TSH us</p>
+        </div>
+        <ul class="rx-codes mono">
+          <li style="--p:.97"><span>GLY</span><i></i><em>0.97</em></li>
+          <li style="--p:.93"><span>CREA</span><i></i><em>0.93</em></li>
+          <li style="--p:.88"><span>UREE</span><i></i><em>0.88</em></li>
+          <li style="--p:.91"><span>NFS</span><i></i><em>0.91</em></li>
+          <li style="--p:.74"><span>VS</span><i></i><em>0.74</em></li>
+          <li style="--p:.86"><span>TSH</span><i></i><em>0.86</em></li>
+        </ul>
+        <p class="mono illus">illustration · sample prescription, real codes</p>
+      </div>
+      <p class="case-intro">
+        Doctors' handwriting, three labs, and a 4 GB laptop GPU. The goal: look at a
+        prescription and pre-fill the analyses the lab will register, plus
+        who the doctor and patient are. Everything runs <strong>offline</strong>,
+        because it's health data.
+      </p>
+      <ul class="points">
+        <li>Collected <b>25,788</b> requests from the labs' servers through a strictly <b>read-only</b> client: certificate pinning, downloads only at night when the labs are closed</li>
+        <li>An off-the-shelf vision-language model found under 25% of the analyses, so I trained my own: an EfficientNet <b>region model</b> that also shows <i>where</i> on the page it saw each analysis</li>
+        <li>An orientation model turns sideways scans upright: <b>198/199</b> correct</li>
+        <li>OCR plus rules identifies the doctor, <b>including doctors it has never seen</b>, and my own CTC line reader reads patient names</li>
+        <li>A review web page where lab staff confirm or correct each suggestion</li>
+      </ul>
+      <div class="stat-row">
+        <div><span class="big mono" data-count="0.83" data-dec="2">0</span><span class="cap">F1 score on predicted analyses (from 0.77)</span></div>
+        <div><span class="big mono" data-count="94" data-suffix="%">0</span><span class="cap">doctors correctly identified, best lab</span></div>
+        <div><span class="big mono" data-count="88" data-suffix="%">0</span><span class="cap">precision of suggested analyses</span></div>
+      </div>
+    </div>
+  </article>
+
+  <!-- Project 3: TalentMatcher -->
+  <article class="case reveal">
+    <div class="case-meta">
+      <span class="mono case-no">C</span>
+      <h3>TalentMatcher</h3>
+      <p class="mono tags">Angular 17 · Spring Boot · Oracle · FastAPI · MongoDB · MiniLM</p>
+      <p class="case-where">Graduation project at ARABSOFT, 2026</p>
+    </div>
+    <div class="case-body">
+      <p class="case-intro">
+        A recruitment platform that ranks candidates for a job offer by meaning,
+        not by keyword. Recruiters post an offer, and TalentMatcher scores every
+        profile and explains the match.
+      </p>
+      <div class="match" aria-hidden="true">
+        <div class="match-card">
+          <p class="mono k">Job offer</p>
+          <p>Backend engineer, Spring Boot, microservices, Oracle</p>
+        </div>
+        <div class="match-meter">
+          <svg viewBox="0 0 120 70"><path class="arc-bg" d="M10 60 A50 50 0 0 1 110 60"/><path class="arc" d="M10 60 A50 50 0 0 1 110 60"/></svg>
+          <span class="mono score">0.00</span>
+        </div>
+        <div class="match-card">
+          <p class="mono k">Candidate</p>
+          <p>3 yrs Java, REST APIs, Docker, PL/SQL</p>
+        </div>
+        <p class="mono illus">illustration · sample pair</p>
+      </div>
+      <ul class="points">
+        <li>Three-tier architecture: Angular front end, Spring Boot and Oracle for the business side, a FastAPI and MongoDB service for the AI</li>
+        <li>Fine-tuned <b>MiniLM-L6-v2</b> on 93,759 job–candidate pairs (Pearson 0.767)</li>
+        <li>Wrote the LinkedIn scraper that collected the data (Selenium, BeautifulSoup)</li>
+        <li>HR dashboard in English, French and Arabic, right-to-left included</li>
+      </ul>
+    </div>
+  </article>
+
+  <!-- Smaller projects -->
+  <div class="more">
+    <p class="mono more-title">Also built</p>
+    <a class="more-row reveal" href="#experience"><span class="mono">2025</span><span class="more-name">Meal-ordering platform at TALAN</span><span class="more-stack mono">Angular · PrimeNG · Spring Boot · Chart.js</span></a>
+    <a class="more-row reveal" href="#experience"><span class="mono">2025</span><span class="more-name">ESP32 field sensors for farmers</span><span class="more-stack mono">ESP32 · IoT · web dashboard</span></a>
+    <div class="more-row reveal"><span class="mono">2024</span><span class="more-name">AI Business Model Canvas generator</span><span class="more-stack mono">Node.js · Angular · NLP</span></div>
+    <div class="more-row reveal"><span class="mono">2024</span><span class="more-name">E-commerce website, agile team</span><span class="more-stack mono">Next.js · Django</span></div>
+    <div class="more-row reveal"><span class="mono">Award</span><span class="more-name">1st Prize, Entrepreneurship Project Challenge</span><span class="more-stack mono">sustainable agriculture · pitch</span></div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section id="experience" class="section">
+  <div class="section-head">
+    <span class="mono idx">02</span>
+    <h2 class="reveal">Experience</h2>
+    <p class="reveal">Four internships and one long part-time job, mostly at the same time as my studies.</p>
+  </div>
+
+  <ol class="timeline">
+    <span class="timeline-line" aria-hidden="true"><span></span></span>
+    <li class="reveal">
+      <span class="when mono">Feb – Jul 2026</span>
+      <div>
+        <h3>Full Stack &amp; AI Engineer <span class="at">ARABSOFT</span></h3>
+        <p>Graduation project: designed and built TalentMatcher end to end, from the scraper and the NLP model to the Angular dashboard.</p>
+      </div>
+    </li>
+    <li class="reveal">
+      <span class="when mono">2022 – 2026</span>
+      <div>
+        <h3>IT Consultant, part-time <span class="at">Leaders Solutions</span></h3>
+        <p>Development and support of the Dynamic Labs software, network installation and cabling, and day-to-day help for users.</p>
+      </div>
+    </li>
+    <li class="reveal">
+      <span class="when mono">Jul – Sep 2025</span>
+      <div>
+        <h3>Full Stack Developer <span class="at">TALAN Tunisia Consulting</span></h3>
+        <p>Employee meal-ordering platform with Angular, PrimeNG, Spring Boot and PostgreSQL, plus a Chart.js dashboard for the admin side.</p>
+      </div>
+    </li>
+    <li class="reveal">
+      <span class="when mono">Jun – Jul 2025</span>
+      <div>
+        <h3>IoT Engineer <span class="at">Université Sesame</span></h3>
+        <p>ESP32 proof of concept collecting environmental data from farmland in real time, with a web page to follow it.</p>
+      </div>
+    </li>
+    <li class="reveal">
+      <span class="when mono">Jul – Aug 2024</span>
+      <div>
+        <h3>Full Stack Developer <span class="at">ARABSOFT</span></h3>
+        <p>Angular front end and J2EE services. Specs, testing and bug fixing with the team.</p>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="section about">
+  <div class="section-head">
+    <span class="mono idx">03</span>
+    <h2 class="reveal">About</h2>
+  </div>
+  <div class="about-grid">
+    <figure class="portrait reveal">
+      <img src="assets/skander.jpg" alt="Portrait of Skander Rekik" width="640" height="748" loading="lazy">
+      <figcaption class="hand">that's me ↑</figcaption>
+    </figure>
+    <div class="about-text">
+      <p class="big-p reveal">
+        I like problems where the data is messy and the result has to be right.
+        A wrong digit on an insurance ID or a missed blood test isn't a small bug for the person at the counter.
+      </p>
+      <p class="reveal">
+        So I measure everything. I keep a test set that the models never see,
+        and I only keep a change if it improves the score. When a model isn't sure,
+        it says so and a person checks. I'm just as comfortable building the boring,
+        solid parts: Spring Boot services, Oracle schemas, Angular screens, Docker.
+      </p>
+      <div class="skills reveal">
+        <div><p class="mono k">Languages</p><p>Python, Java, TypeScript, JavaScript, SQL</p></div>
+        <div><p class="mono k">Front end</p><p>Angular 17, React, Next.js, PrimeNG</p></div>
+        <div><p class="mono k">Back end</p><p>Spring Boot, FastAPI, Django, Node.js, J2EE, .NET</p></div>
+        <div><p class="mono k">AI &amp; data</p><p>PyTorch, OCR, computer vision, NLP, Sentence Transformers, fine-tuning, scraping</p></div>
+        <div><p class="mono k">Databases</p><p>Oracle, PostgreSQL, MongoDB, MySQL</p></div>
+        <div><p class="mono k">DevOps</p><p>Docker, Kubernetes, CI/CD, Git, Linux</p></div>
+        <div><p class="mono k">Spoken</p><p>French, English (fluent)</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="contact">
+  <p class="mono eyebrow reveal">04 — Contact</p>
+  <h2 class="contact-title reveal">Hiring for full stack<br>or <em>applied AI?</em></h2>
+  <p class="reveal">I'm open to full-time roles, in Tunisia or remote. The quickest way to reach me is email.</p>
+  <div class="contact-actions reveal">
+    <button class="email-btn magnetic" type="button" data-email="skander.rekik.sr@gmail.com">
+      <span class="email-text">skander.rekik.sr@gmail.com</span>
+      <span class="email-hint mono">click to copy</span>
+    </button>
+    <div class="contact-links">
+      <a class="link-arrow" href="https://www.linkedin.com/in/skander-rekik-sr" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="link-arrow" href="https://github.com/skanderre" target="_blank" rel="noopener">GitHub</a>
+      <a class="link-arrow" href="assets/Skander_Rekik_CV_2026.pdf" download>Download CV (PDF)</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer mono">
+  <span>© 2026 Skander Rekik</span>
+  <span>Tunis, Tunisia</span>
+  <a href="#top">Back to top ↑</a>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
