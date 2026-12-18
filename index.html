@@ -85,7 +85,7 @@
 
 <!-- ============ FACTS ============ -->
 <section class="facts">
-  <div class="fact reveal"><span class="num" data-count="25788" data-sep="1">0</span><span class="cap">prescriptions used to train a model that predicts lab analyses</span></div>
+  <div class="fact reveal"><span class="num" data-count="25788" data-sep="1">0</span><span class="cap">lab requests in the dataset behind my prescription reader</span></div>
   <div class="fact reveal"><span class="num" data-count="93759" data-sep="1">0</span><span class="cap">job–candidate pairs used to fine-tune TalentMatcher's NLP model</span></div>
   <div class="fact reveal"><span class="num" data-count="4">0</span><span class="cap">years of part-time work alongside my degree</span></div>
   <div class="fact reveal"><span class="num num-text">Très&nbsp;Bien</span><span class="cap">highest distinction, Software Engineering, Université Sesame 2026</span></div>
@@ -96,7 +96,7 @@
   <div class="section-head">
     <span class="mono idx">01</span>
     <h2 class="reveal">Selected work</h2>
-    <p class="reveal">Three projects I'd happily walk you through in an interview. Real data, real users, measured results.</p>
+    <p class="reveal">Three projects I'd happily walk you through in an interview. Real data, measured results.</p>
   </div>
 
   <!-- Project 1: CNAM -->
@@ -105,6 +105,7 @@
       <span class="mono case-no">A</span>
       <h3>Health-insurance booklet reader</h3>
       <p class="mono tags">Python · OpenCV · PaddleOCR · fine-tuning · FastAPI</p>
+      <p class="case-where">Leaders Solutions, 2026</p>
     </div>
     <div class="case-body">
       <p class="case-intro">
@@ -143,7 +144,8 @@
     <div class="case-meta">
       <span class="mono case-no">B</span>
       <h3>Handwritten prescription reader</h3>
-      <p class="mono tags">PyTorch · EfficientNet · CTC handwriting model · RapidOCR · FastAPI</p>
+      <p class="mono tags">PyTorch · EfficientNet · CTC handwriting model · RapidOCR</p>
+      <p class="case-where">Leaders Solutions, 2026</p>
     </div>
     <div class="case-body">
       <div class="rx" aria-hidden="true">
@@ -171,16 +173,16 @@
         because it's health data.
       </p>
       <ul class="points">
-        <li>Collected <b>25,788</b> requests from the labs' servers through a strictly <b>read-only</b> client: certificate pinning, downloads only at night when the labs are closed</li>
+        <li>Collected <b>25,788</b> requests from the labs' servers through a strictly <b>read-only</b> client: certificate pinning, and downloads moved to the night so the labs are never slowed down</li>
         <li>An off-the-shelf vision-language model found under 25% of the analyses, so I trained my own: an EfficientNet <b>region model</b> that also shows <i>where</i> on the page it saw each analysis</li>
         <li>An orientation model turns sideways scans upright: <b>198/199</b> correct</li>
         <li>OCR plus rules identifies the doctor, <b>including doctors it has never seen</b>, and my own CTC line reader reads patient names</li>
-        <li>A review web page where lab staff confirm or correct each suggestion</li>
+        <li>A review web page to confirm or correct each suggestion</li>
       </ul>
       <div class="stat-row">
-        <div><span class="big mono" data-count="0.83" data-dec="2">0</span><span class="cap">F1 score on predicted analyses (from 0.77)</span></div>
+        <div><span class="big mono" data-count="0.89" data-dec="2">0</span><span class="cap">F1 score on 2,000 held-out requests (first three-lab model: 0.78)</span></div>
         <div><span class="big mono" data-count="94" data-suffix="%">0</span><span class="cap">doctors correctly identified, best lab</span></div>
-        <div><span class="big mono" data-count="88" data-suffix="%">0</span><span class="cap">precision of suggested analyses</span></div>
+        <div><span class="big mono" data-count="92" data-suffix="%">0</span><span class="cap">precision of suggested analyses</span></div>
       </div>
     </div>
   </article>
@@ -196,8 +198,7 @@
     <div class="case-body">
       <p class="case-intro">
         A recruitment platform that ranks candidates for a job offer by meaning,
-        not by keyword. Recruiters post an offer, and TalentMatcher scores every
-        profile and explains the match.
+        not by keyword. It compares each profile with the offer and gives the pair a match score.
       </p>
       <div class="match" aria-hidden="true">
         <div class="match-card">
@@ -218,7 +219,7 @@
         <li>Three-tier architecture: Angular front end, Spring Boot and Oracle for the business side, a FastAPI and MongoDB service for the AI</li>
         <li>Fine-tuned <b>MiniLM-L6-v2</b> on 93,759 job–candidate pairs (Pearson 0.767)</li>
         <li>Wrote the LinkedIn scraper that collected the data (Selenium, BeautifulSoup)</li>
-        <li>HR dashboard in English, French and Arabic, right-to-left included</li>
+        <li>HR dashboard in English, French and Arabic</li>
       </ul>
     </div>
   </article>
@@ -227,9 +228,9 @@
   <div class="more">
     <p class="mono more-title">Also built</p>
     <a class="more-row reveal" href="#experience"><span class="mono">2025</span><span class="more-name">Meal-ordering platform at TALAN</span><span class="more-stack mono">Angular · PrimeNG · Spring Boot · Chart.js</span></a>
-    <a class="more-row reveal" href="#experience"><span class="mono">2025</span><span class="more-name">ESP32 field sensors for farmers</span><span class="more-stack mono">ESP32 · IoT · web dashboard</span></a>
-    <div class="more-row reveal"><span class="mono">2024</span><span class="more-name">AI Business Model Canvas generator</span><span class="more-stack mono">Node.js · Angular · NLP</span></div>
-    <div class="more-row reveal"><span class="mono">2024</span><span class="more-name">E-commerce website, agile team</span><span class="more-stack mono">Next.js · Django</span></div>
+    <a class="more-row reveal" href="#experience"><span class="mono">2025</span><span class="more-name">ESP32 sensors for agricultural monitoring</span><span class="more-stack mono">ESP32 · IoT · web dashboard</span></a>
+    <div class="more-row reveal"><span class="mono">Study</span><span class="more-name">AI Business Model Canvas generator</span><span class="more-stack mono">Node.js · Angular · NLP</span></div>
+    <div class="more-row reveal"><span class="mono">Study</span><span class="more-name">E-commerce website, agile team</span><span class="more-stack mono">Next.js · Django</span></div>
     <div class="more-row reveal"><span class="mono">Award</span><span class="more-name">1st Prize, Entrepreneurship Project Challenge</span><span class="more-stack mono">sustainable agriculture · pitch</span></div>
   </div>
 </section>
@@ -239,11 +240,18 @@
   <div class="section-head">
     <span class="mono idx">02</span>
     <h2 class="reveal">Experience</h2>
-    <p class="reveal">Four internships and one long part-time job, mostly at the same time as my studies.</p>
+    <p class="reveal">Now working on applied AI, after several internships and a part-time job alongside my studies.</p>
   </div>
 
   <ol class="timeline">
     <span class="timeline-line" aria-hidden="true"><span></span></span>
+    <li class="reveal">
+      <span class="when mono">2026 – Present</span>
+      <div>
+        <h3>AI Engineer <span class="at">Leaders Solutions</span></h3>
+        <p>Building the two document readers shown above: CNAM insurance booklets and handwritten prescriptions, from the OCR and vision models to the API and review screens.</p>
+      </div>
+    </li>
     <li class="reveal">
       <span class="when mono">Feb – Jul 2026</span>
       <div>
@@ -269,7 +277,7 @@
       <span class="when mono">Jun – Jul 2025</span>
       <div>
         <h3>IoT Engineer <span class="at">Université Sesame</span></h3>
-        <p>ESP32 proof of concept collecting environmental data from farmland in real time, with a web page to follow it.</p>
+        <p>ESP32 proof of concept collecting environmental data in real time, with a web page to follow it.</p>
       </div>
     </li>
     <li class="reveal">
@@ -321,7 +329,7 @@
 <section id="contact" class="contact">
   <p class="mono eyebrow reveal">04 — Contact</p>
   <h2 class="contact-title reveal">Hiring for full stack<br>or <em>applied AI?</em></h2>
-  <p class="reveal">I'm open to full-time roles, in Tunisia or remote. The quickest way to reach me is email.</p>
+  <p class="reveal">Tell me about the role or the project. The quickest way to reach me is email.</p>
   <div class="contact-actions reveal">
     <button class="email-btn magnetic" type="button" data-email="skander.rekik.sr@gmail.com">
       <span class="email-text">skander.rekik.sr@gmail.com</span>
@@ -330,7 +338,8 @@
     <div class="contact-links">
       <a class="link-arrow" href="https://www.linkedin.com/in/skander-rekik-sr" target="_blank" rel="noopener">LinkedIn</a>
       <a class="link-arrow" href="https://github.com/skanderre" target="_blank" rel="noopener">GitHub</a>
-      <a class="link-arrow" href="assets/Skander_Rekik_CV_2026.pdf" download>Download CV (PDF)</a>
+      <a class="link-arrow" href="assets/Skander_Rekik_CV_2026.pdf" download>CV in English</a>
+      <a class="link-arrow" href="assets/Skander_Rekik_CV_2026_FR.pdf" download>CV en français</a>
     </div>
   </div>
 </section>
