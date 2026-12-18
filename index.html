@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <div class="grain" aria-hidden="true"></div>
@@ -27,7 +27,11 @@
   </nav>
   <div class="topbar-right">
     <span class="clock mono"><span class="dot"></span>Tunis <span id="clock">--:--</span></span>
-    <a class="btn btn-small" href="assets/Skander_Rekik_CV_2026.pdf" download>CV <span aria-hidden="true">↓</span></a>
+    <div class="lang mono" role="group" aria-label="Language / Langue">
+      <button type="button" data-lang="en" aria-pressed="true" aria-label="English">EN</button>
+      <button type="button" data-lang="fr" aria-pressed="false" aria-label="Français">FR</button>
+    </div>
+    <a class="btn btn-small" data-cv href="assets/Skander_Rekik_CV_2026.pdf" download>CV <span aria-hidden="true">↓</span></a>
   </div>
 </header>
 
@@ -338,8 +342,7 @@
     <div class="contact-links">
       <a class="link-arrow" href="https://www.linkedin.com/in/skander-rekik-sr" target="_blank" rel="noopener">LinkedIn</a>
       <a class="link-arrow" href="https://github.com/skanderre" target="_blank" rel="noopener">GitHub</a>
-      <a class="link-arrow" href="assets/Skander_Rekik_CV_2026.pdf" download>CV in English</a>
-      <a class="link-arrow" href="assets/Skander_Rekik_CV_2026_FR.pdf" download>CV en français</a>
+      <a class="link-arrow" data-cv href="assets/Skander_Rekik_CV_2026.pdf" download>Download my CV</a>
     </div>
   </div>
 </section>
@@ -352,6 +355,7 @@
   <a href="#top">Back to top ↑</a>
 </footer>
 
-<script src="main.js"></script>
+<script src="lang.js"></script>
+<script src="main.js?v=2"></script>
 </body>
 </html>

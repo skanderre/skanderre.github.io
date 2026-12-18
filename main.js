@@ -23,13 +23,16 @@
 
   // Counters
   const fmt = (n, el) => {
+    const fr = i18n.lang === "fr";
     const dec = +(el.dataset.dec || 0);
     let s = dec ? n.toFixed(dec) : Math.round(n).toString();
-    if (el.dataset.sep) s = s.replace(/\B(?=(\d{3})+(?!\d))/g, ",");
-    return s + (el.dataset.suffix || "");
+    if (el.dataset.sep) s = s.replace(/\B(?=(\d{3})+(?!\d))/g, fr ? "\u00a0" : ",");
+    if (fr) s = s.replace(".", ",");
+    return s + (fr && el.dataset.suffix ? "\u00a0" : "") + (el.dataset.suffix || "");
   };
   const count = (el) => {
     const end = parseFloat(el.dataset.count);
+    el.dataset.counted = "1";
     if (reduced) { el.textContent = fmt(end, el); return; }
     const dur = 1600, t0 = performance.now();
     const step = (t) => {
@@ -39,6 +42,11 @@
     };
     requestAnimationFrame(step);
   };
+
+  // Numbers already shown switch to the other language's format
+  document.addEventListener("langchange", () => {
+    document.querySelectorAll("[data-counted]").forEach((el) => { el.textContent = fmt(parseFloat(el.dataset.count), el); });
+  });
 
   // Match score
   const score = document.querySelector(".score");
@@ -99,11 +107,11 @@
     const hint = eb.querySelector(".email-hint");
     try {
       await navigator.clipboard.writeText(eb.dataset.email);
-      hint.textContent = "copied ✓";
+      hint.textContent = i18n.t("copied ✓");
     } catch {
       location.href = "mailto:" + eb.dataset.email;
     }
-    setTimeout(() => (hint.textContent = "click to copy"), 2200);
+    setTimeout(() => (hint.textContent = i18n.t("click to copy")), 2200);
   });
 
   // Scanner demo: scan line passes, each field is boxed and typed into the JSON panel
